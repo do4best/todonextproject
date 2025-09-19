@@ -2,7 +2,7 @@ import React from 'react';
 import {eventBuildCompleted} from "next/dist/telemetry/events";
 
 function ToDoItem({completed, title}) {
-    return <li className={completed?"strike-through":undefined}>
+    return <li className={completed?"strike-through":""}>
         {title}
     </li>
 }
